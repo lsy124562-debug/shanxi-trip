@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe6">
+<title>山西五日旅行手册 · 12.25—12.29</title>
+<style>
+:root{
+  --bg:#f4efe6; --paper:#fffaf0; --paper2:#fbf5e9;
+  --ink:#2e2a26; --muted:#6f665c; --line:#ded3bf; --shadow:rgba(80,60,30,.13);
+  --d1:#c1443b; --d2:#d97b29; --d3:#2e7d5b; --d4:#7a4fa3; --d5:#2f6fb0;
+  --hili:#fff3d6; --tag:#efe4cf;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#1a1917; --paper:#26241f; --paper2:#2f2b25;
+    --ink:#ece5d8; --muted:#a89e8f; --line:#3d3831; --shadow:rgba(0,0,0,.45);
+    --d1:#ef6a5e; --d2:#f0a049; --d3:#4cbb8b; --d4:#b78ade; --d5:#63a9ea;
+    --hili:#4a3a1e; --tag:#37322a;
+  }
+}
+:root[data-theme="light"]{
+  --bg:#f4efe6; --paper:#fffaf0; --paper2:#fbf5e9;
+  --ink:#2e2a26; --muted:#6f665c; --line:#ded3bf; --shadow:rgba(80,60,30,.13);
+  --d1:#c1443b; --d2:#d97b29; --d3:#2e7d5b; --d4:#7a4fa3; --d5:#2f6fb0;
+  --hili:#fff3d6; --tag:#efe4cf;
+}
+:root[data-theme="dark"]{
+  --bg:#1a1917; --paper:#26241f; --paper2:#2f2b25;
+  --ink:#ece5d8; --muted:#a89e8f; --line:#3d3831; --shadow:rgba(0,0,0,.45);
+  --d1:#ef6a5e; --d2:#f0a049; --d3:#4cbb8b; --d4:#b78ade; --d5:#63a9ea;
+  --hili:#4a3a1e; --tag:#37322a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  line-height:1.6; font-size:15px;
+  background-image:radial-gradient(circle at 12% 8%,rgba(180,140,80,.07) 0,transparent 32%),radial-gradient(circle at 88% 30%,rgba(180,140,80,.06) 0,transparent 30%);
+}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px 80px}
+header{padding:34px 0 10px;text-align:center;position:relative}
+header h1{font-family:Georgia,"Songti SC","STSong",serif;font-size:30px;margin:0 0 6px;letter-spacing:2px}
+header .sub{color:var(--muted);font-size:14px;letter-spacing:1px}
+header .tz{display:inline-block;margin-top:10px;font-size:12px;color:var(--muted);border:1px dashed var(--line);border-radius:999px;padding:3px 12px}
+#themeBtn{position:absolute;right:2px;top:30px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;width:40px;height:40px;font-size:18px;cursor:pointer;box-shadow:0 2px 8px var(--shadow)}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px 0 26px}
+nav a{font-size:13px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 13px;background:var(--paper)}
+nav a:active{background:var(--hili)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:0 4px 18px var(--shadow);padding:20px;margin-bottom:20px}
+h2{font-family:Georgia,"Songti SC",serif;font-size:21px;margin:0 0 16px;display:flex;align-items:center;gap:9px}
+h2 .num{font-size:12px;color:var(--paper);background:var(--ink);border-radius:6px;padding:2px 7px;font-family:inherit}
+
+/* 此刻关注 */
+#now{background:linear-gradient(135deg,var(--hili),var(--paper));border:1px solid var(--line)}
+.now-label{font-size:12px;letter-spacing:3px;color:var(--muted);margin-bottom:8px}
+.now-event{font-family:Georgia,"Songti SC",serif;font-size:20px;font-weight:700;margin-bottom:2px}
+.now-note{font-size:13px;color:var(--muted);margin-bottom:16px}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.count div{text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 4px 8px}
+.count b{display:block;font-family:Georgia,serif;font-size:32px;line-height:1.1;font-variant-numeric:tabular-nums}
+.count span{font-size:11px;color:var(--muted);letter-spacing:1px}
+.now-time{margin-top:12px;font-size:12px;color:var(--muted);text-align:center}
+.now-all{margin-top:14px;border-top:1px dashed var(--line);padding-top:10px}
+.now-all summary{cursor:pointer;font-size:13px;color:var(--muted)}
+.now-all ul{margin:10px 0 0;padding-left:18px;font-size:13px;color:var(--ink)}
+.now-all li{padding:3px 0}
+.now-all li b{font-variant-numeric:tabular-nums}
+
+/* 地图 */
+#map svg{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:12px;color:var(--muted)}
+.legend i{display:inline-block;width:16px;height:4px;border-radius:3px;vertical-align:middle;margin-right:5px}
+.map-note{font-size:11px;color:var(--muted);margin-top:10px}
+.houses{font-size:12px;color:var(--muted);margin-top:8px}
+
+/* 已确认 */
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.item{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--paper2)}
+.item h3{margin:0 0 8px;font-size:15px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.item .kind{font-size:11px;color:var(--paper);border-radius:5px;padding:1px 7px}
+.item p{margin:3px 0;font-size:13px}
+.item .kv{color:var(--muted)}
+.item a{color:var(--d5);text-decoration:none}
+.badge-ok{font-size:10px;background:var(--d3);color:#fff;border-radius:5px;padding:1px 6px}
+.badge-wait{font-size:10px;background:var(--d2);color:#fff;border-radius:5px;padding:1px 6px}
+.sec-hint{font-size:12px;color:var(--muted);margin:-6px 0 14px}
+
+/* 逐日 */
+.day{border:1px solid var(--line);border-radius:16px;margin-bottom:14px;overflow:hidden;background:var(--paper);box-shadow:0 3px 12px var(--shadow)}
+.day>summary{list-style:none;cursor:pointer;padding:15px 18px;background:var(--paper2);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.day>summary::-webkit-details-marker{display:none}
+.day>summary .dtitle{font-family:Georgia,"Songti SC",serif;font-size:17px;font-weight:700;flex:1}
+.day>summary .dot{width:11px;height:11px;border-radius:50%;background:var(--c);flex:none}
+.day>summary .stay{font-size:12px;color:var(--muted);border:1px dashed var(--line);border-radius:999px;padding:2px 10px}
+.day>summary .arrow{color:var(--muted);transition:transform .2s}
+.day[open]>summary .arrow{transform:rotate(90deg)}
+.day-body{padding:16px 18px}
+.daymap{background:var(--paper2);border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:12px}
+.daymap svg{width:100%;height:auto;display:block}
+.navall{display:inline-block;font-size:13px;text-decoration:none;color:#fff;background:var(--c);border-radius:999px;padding:8px 16px;margin-bottom:16px}
+.tl{position:relative;padding-left:0}
+.row{display:grid;grid-template-columns:88px 1fr;gap:12px;padding:9px 0;border-top:1px dashed var(--line)}
+.row:first-child{border-top:none}
+.row .t{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:2px}
+.row .c{font-size:14px}
+.row .c b{font-weight:700}
+.loc{color:var(--d5);text-decoration:none;border-bottom:1px dotted var(--d5)}
+.need{font-size:10px;background:var(--d2);color:#fff;border-radius:5px;padding:1px 6px;margin-left:6px;white-space:nowrap}
+.meal{color:var(--muted)}
+.split{font-size:12px;font-weight:700;color:var(--c);margin:14px 0 4px;letter-spacing:1px}
+
+/* 待办 */
+#todos ul{list-style:none;margin:0;padding:0;counter-reset:t}
+#todos li{counter-increment:t;position:relative;padding:11px 0 11px 38px;border-top:1px dashed var(--line);font-size:14px}
+#todos li:first-child{border-top:none}
+#todos li::before{content:counter(t);position:absolute;left:0;top:11px;width:24px;height:24px;border-radius:7px;background:var(--tag);color:var(--ink);font-size:12px;display:flex;align-items:center;justify-content:center;font-weight:700}
+#todos li.hot::before{background:var(--d1);color:#fff}
+#todos li b{color:var(--d1)}
+
+/* 贴士 */
+.tips{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:640px){.tips{grid-template-columns:1fr 1fr}}
+.tip{border-left:3px solid var(--c);background:var(--paper2);border-radius:0 10px 10px 0;padding:10px 14px;font-size:13px}
+.tip b{display:block;margin-bottom:3px}
+.tip.call b span{color:var(--d5)}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:20px 0 0;line-height:1.8}
+a.tel{color:var(--d5);text-decoration:none}
+/* 访问口令遮罩 */
+#gate{position:fixed;inset:0;z-index:99999;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:20px}
+#gate.hide{display:none}
+.gate-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 30px var(--shadow);padding:32px 26px;width:100%;max-width:340px;text-align:center}
+.gate-card h2{font-size:18px;margin:0 0 6px;color:var(--ink)}
+.gate-card p{font-size:13px;color:var(--muted);margin:0 0 20px;line-height:1.6}
+.gate-card input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:16px;border:1px solid var(--line);border-radius:10px;background:var(--paper2);color:var(--ink);outline:none}
+.gate-card input:focus{border-color:var(--d2)}
+.gate-card button{width:100%;margin-top:12px;padding:12px;font-size:15px;font-weight:600;border:0;border-radius:10px;background:var(--d2);color:#fff;cursor:pointer}
+.gate-err{color:var(--d1)!important;min-height:18px;margin-top:10px!important;font-size:12px!important}
+</style>
+</head>
+<body>
+<!-- 访问口令 -->
+<div id="gate">
+  <div class="gate-card">
+    <h2>山西五日旅行手册</h2>
+    <p>请输入访问口令后查看</p>
+    <input id="gateInput" type="password" inputmode="text" autocomplete="off" placeholder="口令" aria-label="访问口令">
+    <button id="gateBtn" type="button">进入</button>
+    <p class="gate-err" id="gateErr"></p>
+  </div>
+</div>
+<div class="wrap">
+
+<header>
+  <button id="themeBtn" title="切换昼夜配色" aria-label="切换昼夜配色">◐</button>
+  <h1>山西五日旅行手册</h1>
+  <div class="sub">12月25日 — 12月29日 · 大同进 太原出 · 四人行</div>
+  <div class="tz">所有时间均为北京时间 · UTC+8</div>
+</header>
+
+<nav>
+  <a href="#now">此刻关注</a>
+  <a href="#map">路线总览</a>
+  <a href="#bookings">已确认</a>
+  <a href="#days">逐日行程</a>
+  <a href="#todos">待办</a>
+  <a href="#tips">贴士</a>
+</nav>
+
+<!-- 此刻关注 -->
+<section class="card" id="now">
+  <div class="now-label">此 刻 关 注</div>
+  <div class="now-event" id="evName">读取中…</div>
+  <div class="now-note" id="evNote"></div>
+  <div class="count">
+    <div><b id="cd">--</b><span>天</span></div>
+    <div><b id="ch">--</b><span>时</span></div>
+    <div><b id="cm">--</b><span>分</span></div>
+    <div><b id="cs">--</b><span>秒</span></div>
+  </div>
+  <div class="now-time" id="evTime"></div>
+  <details class="now-all">
+    <summary>查看全部关键时间点（含预约提醒）</summary>
+    <ul id="evList"></ul>
+  </details>
+</section>
+
+<!-- 总览地图 -->
+<section class="card" id="map">
+  <h2><span class="num">图</span>路线总览</h2>
+  <svg viewBox="0 0 360 440" role="img" aria-label="山西五日路线示意图">
+    <defs>
+      <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4"/></filter>
+    </defs>
+    <!-- 手绘省界示意 -->
+    <path d="M150 40 C210 38 268 62 286 104 C300 138 276 168 250 196 C232 220 224 250 214 286 C204 322 176 372 128 408 C110 420 92 414 84 396 C104 360 122 322 128 288 C136 250 122 216 112 182 C102 146 108 92 150 40 Z"
+      fill="none" stroke="var(--line)" stroke-width="2" stroke-dasharray="7 6" filter="url(#rough)"/>
+    <text x="196" y="30" font-size="12" fill="var(--muted)" font-family="Georgia,serif">晋北 → 晋中（示意）</text>
+
+    <!-- 路线 按天分色 -->
+    <g fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)">
+      <path d="M196 78 Q236 92 258 122 Q226 104 176 88" stroke="var(--d1)"/>
+      <path d="M176 88 Q150 68 134 72 Q154 80 176 88" stroke="var(--d2)"/>
+      <path d="M176 88 Q196 126 198 150 Q172 178 152 204 Q142 254 136 298" stroke="var(--d3)"/>
+      <path d="M136 298 Q116 314 90 384" stroke="var(--d4)"/>
+      <path d="M90 384 Q128 340 158 312" stroke="var(--d5)"/>
+    </g>
+
+    <!-- 地点 -->
+    <g font-size="11" font-family="Georgia,'Songti SC',serif" fill="var(--ink)">
+      <circle cx="196" cy="78" r="4.5" fill="var(--d2)"/><text x="204" y="74">云冈石窟</text>
+      <circle cx="176" cy="88" r="4.5" fill="var(--d1)"/><text x="120" y="102">大同古城</text>
+      <circle cx="258" cy="122" r="4.5" fill="var(--d1)"/><text x="266" y="126">悬空寺</text>
+      <circle cx="198" cy="150" r="4.5" fill="var(--d3)"/><text x="206" y="154">应县木塔</text>
+      <circle cx="152" cy="204" r="4.5" fill="var(--d3)"/><text x="96" y="200">雁门关</text>
+      <circle cx="136" cy="298" r="4.5" fill="var(--d3)"/><text x="144" y="294">太原</text>
+      <circle cx="116" cy="314" r="4.5" fill="var(--d4)"/><text x="42" y="330">晋祠</text>
+      <circle cx="158" cy="312" r="4.5" fill="var(--d5)"/><text x="166" y="318">博物院</text>
+      <circle cx="90" cy="384" r="4.5" fill="var(--d4)"/><text x="98" y="388">平遥古城</text>
+    </g>
+    <!-- 住宿标记 -->
+    <g font-size="10" fill="var(--muted)">
+      <text x="176" y="128">🏠 大同 25·26</text>
+      <text x="148" y="338">🏠 太原 27</text>
+      <text x="34" y="404">🏠 平遥 28</text>
+    </g>
+  </svg>
+  <div class="legend">
+    <span><i style="background:var(--d1)"></i>12/25</span>
+    <span><i style="background:var(--d2)"></i>12/26</span>
+    <span><i style="background:var(--d3)"></i>12/27</span>
+    <span><i style="background:var(--d4)"></i>12/28</span>
+    <span><i style="background:var(--d5)"></i>12/29</span>
+  </div>
+  <div class="houses">🏠 为当晚住宿地。路线为示意走向，不代表实际比例与方位。</div>
+</section>
+
+<!-- 已确认 -->
+<section class="card" id="bookings">
+  <h2><span class="num">✓</span>已确认信息</h2>
+  <p class="sec-hint">时间均为北京时间 UTC+8。点地址/电话可直接唤起地图或拨号。</p>
+  <div class="grid">
+
+    <div class="item">
+      <h3><span class="kind" style="background:var(--d5)">机票</span>去程 <span class="badge-ok">已出票</span></h3>
+      <p><b>AQ1051 九元航空 · 直飞</b></p>
+      <p class="kv">12/25 周五　广州 06:20 → 大同云冈 09:35</p>
+    </div>
+
+    <div class="item">
+      <h3><span class="kind" style="background:var(--d2)">机票</span>返程 · 早飞 1 位 <span class="badge-ok">已出票</span></h3>
+      <p><b>太原 → 无锡　12:55 起飞</b></p>
+      <p class="kv">航班号待补；10:30 前须到武宿机场</p>
+    </div>
+
+    <div class="item">
+      <h3><span class="kind" style="background:var(--d2)">机票</span>返程 · 其余 3 位 <span class="badge-wait">待订</span></h3>
+      <p><b>太原 → 深圳　傍晚 / 晚班</b></p>
+      <p class="kv">当天订；建议 18:00 后起飞，给博物院留时间</p>
+    </div>
+
+    <div class="item">
+      <h3><span class="kind" style="background:var(--d3)">包车</span>全程 5 天 <span class="badge-ok">已确认</span></h3>
+      <p><b>魏牌高山 · 插混四驱 · 7 座</b></p>
+      <p class="kv">车牌 晋AH60322</p>
+      <p class="kv">司机 靖志聪　<a class="tel" href="tel:15934215764">15934215764</a></p>
+      <p class="kv">大同取车 · 太原还车（异地）</p>
+    </div>
+
+    <div class="item">
+      <h3><span class="kind" style="background:var(--d1)">酒店</span>大同 2 晚 <span class="badge-ok">已订</span></h3>
+      <p><b>大同平城福朋喜来登酒店</b></p>
+      <p class="kv">12/25 15:00 入住 → 12/27 12:00 退房（2 晚）</p>
+      <p class="kv">大同平城区古城街万寿路上河时代广场 E 座</p>
+      <p class="kv"><a href="https://api.map.baidu.com/marker?location=40.0899,113.2796&amp;title=大同平城福朋喜来登酒店&amp;content=大同平城区古城街万寿路上河时代广场E座&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">地图导航</a>　<a class="tel" href="tel:03525353333">0352-5353333</a></p>
+    </div>
+
+    <div class="item">
+      <h3><span class="kind" style="background:var(--d4)">酒店</span>太原 1 晚 <span class="badge-ok">已订</span></h3>
+      <p><b>太原柳巷五洲假日酒店</b>（Holiday Inn）</p>
+      <p class="kv">12/27 入住 → 12/28 退房 · 豪华双床房 ×2</p>
+      <p class="kv">太原迎泽区水西门街 6 号（柳巷/钟楼街旁）</p>
+      <p class="kv"><a href="https://api.map.baidu.com/marker?location=37.8680,112.5500&amp;title=太原柳巷五洲假日酒店&amp;content=太原迎泽区水西门街6号&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">地图导航</a>　<a class="tel" href="tel:03514608888">0351-4608888</a></p>
+    </div>
+
+    <div class="item">
+      <h3><span class="kind" style="background:var(--d5)">酒店</span>平遥 1 晚 <span class="badge-ok">已订</span></h3>
+      <p><b>平遥古城太和门亚朵酒店</b></p>
+      <p class="kv">12/28 14:00 后入住 → 12/29 14:00 前退房 · 高级双床房 ×2</p>
+      <p class="kv">平遥县古城街道安家街陈家巷 16 号（古城内，有接驳车）</p>
+      <p class="kv"><a href="https://api.map.baidu.com/marker?location=37.1970,112.1860&amp;title=平遥古城太和门亚朵酒店&amp;content=平遥县古城街道安家街陈家巷16号&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">地图导航</a>　<a class="tel" href="tel:03545680288">0354-5680288</a></p>
+    </div>
+
+    <div class="item">
+      <h3><span class="kind" style="background:var(--d1)">门票</span>悬空寺登临票 <span class="badge-ok">已购齐 4 张</span></h3>
+      <p><b>12/25 周五 · 登临票 ¥100/人</b></p>
+      <p class="kv">当日购买时间段内有效；入园票 15 元另计，现场买</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- 逐日行程 -->
+<section class="card" id="days">
+  <h2><span class="num">▶</span>逐日行程</h2>
+  <p class="sec-hint">点每天标题展开路线图与全天导航；点带下划线的地点名可直接导航。</p>
+
+  <!-- 12/25 -->
+  <details class="day" open style="--c:var(--d1)">
+    <summary><span class="dot"></span><span class="dtitle">12/25 周五 · 落地直奔悬空寺</span><span class="stay">住大同古城内</span><span class="arrow">›</span></summary>
+    <div class="day-body">
+      <div class="daymap">
+        <svg viewBox="0 0 320 90" role="img" aria-label="12月25日路线：机场—浑源悬空寺—大同古城">
+          <path d="M30 55 Q95 20 170 58 Q110 30 268 55" fill="none" stroke="var(--d1)" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+          <g font-size="11" fill="var(--ink)" font-family="Georgia,'Songti SC',serif">
+            <circle cx="30" cy="55" r="5" fill="var(--d1)"/><text x="8" y="78">云冈机场</text>
+            <circle cx="170" cy="58" r="5" fill="var(--d1)"/><text x="146" y="80">浑源悬空寺</text>
+            <circle cx="268" cy="55" r="5" fill="var(--d1)"/><text x="244" y="78">大同古城</text>
+          </g>
+        </svg>
+      </div>
+      <a class="navall" href="https://api.map.baidu.com/direction?origin=40.0580,113.1180&amp;destination=40.0899,113.2796&amp;mid=39.6593,113.7003&amp;mode=driving&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">一键打开全天多点导航</a>
+      <div class="tl">
+        <div class="row"><div class="t">06:20–09:35</div><div class="c"><b>广州 → 大同云冈机场</b>，AQ1051 直飞</div></div>
+        <div class="row"><div class="t">09:35–10:15</div><div class="c">落地、取行李、与包车会合装车</div></div>
+        <div class="row"><div class="t">10:15–11:15</div><div class="c"><a class="loc" href="https://api.map.baidu.com/marker?location=39.7030,113.7233&amp;title=浑源县城&amp;content=浑源县城&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">机场 → 浑源县城</a>，68km / 1h</div></div>
+        <div class="row"><div class="t">11:15–12:00</div><div class="c meal">午餐：浑源凉粉、黄芪羊肉汤（先吃再上山，别空腹）</div></div>
+        <div class="row"><div class="t">12:00–12:15</div><div class="c">县城 → <a class="loc" href="https://api.map.baidu.com/marker?location=39.6600,113.6980&amp;title=恒山游客中心&amp;content=恒山游客中心&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">恒山游客中心</a></div></div>
+        <div class="row"><div class="t">12:15–12:35</div><div class="c">停车、摆渡车 20 元/人（强制）、进景区</div></div>
+        <div class="row"><div class="t">12:35–14:05</div><div class="c"><b><a class="loc" href="https://api.map.baidu.com/marker?location=39.6593,113.7003&amp;title=悬空寺&amp;content=悬空寺&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">悬空寺</a>登临 1.5h</b>（下午场登临票）<span class="need">需预约</span></div></div>
+        <div class="row"><div class="t">14:05–14:25</div><div class="c">下来、摆渡车回游客中心</div></div>
+        <div class="row"><div class="t">14:25–15:40</div><div class="c">浑源 → 大同市区，入住休整、卸行李</div></div>
+        <div class="row"><div class="t">16:10–16:50</div><div class="c"><a class="loc" href="https://api.map.baidu.com/marker?location=40.0899,113.2796&amp;title=华严寺&amp;content=华严寺&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">华严寺</a>（17:00 停止入园，赶不上挪到次日）</div></div>
+        <div class="row"><div class="t">18:00–19:30</div><div class="c meal">晚餐（古城内，铜火锅/百花烧麦）+ 古城夜景</div></div>
+      </div>
+    </div>
+  </details>
+
+  <!-- 12/26 -->
+  <details class="day" style="--c:var(--d2)">
+    <summary><span class="dot"></span><span class="dtitle">12/26 周六 · 云冈石窟 + 大同古城</span><span class="stay">住大同古城内</span><span class="arrow">›</span></summary>
+    <div class="day-body">
+      <div class="daymap">
+        <svg viewBox="0 0 320 90" role="img" aria-label="12月26日路线：大同古城—云冈石窟—大同古城">
+          <path d="M250 55 Q140 25 60 55 Q140 82 250 55" fill="none" stroke="var(--d2)" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+          <g font-size="11" fill="var(--ink)" font-family="Georgia,'Songti SC',serif">
+            <circle cx="60" cy="55" r="5" fill="var(--d2)"/><text x="30" y="78">云冈石窟</text>
+            <circle cx="250" cy="55" r="5" fill="var(--d2)"/><text x="222" y="78">大同古城</text>
+          </g>
+        </svg>
+      </div>
+      <a class="navall" href="https://api.map.baidu.com/direction?origin=40.0899,113.2796&amp;destination=40.0899,113.2796&amp;mid=40.1104,113.1296&amp;mode=driving&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">一键打开全天多点导航</a>
+      <div class="tl">
+        <div class="row"><div class="t">08:00–08:30</div><div class="c meal">早餐</div></div>
+        <div class="row"><div class="t">08:30–09:00</div><div class="c">酒店 → <a class="loc" href="https://api.map.baidu.com/marker?location=40.1104,113.1296&amp;title=云冈石窟&amp;content=云冈石窟&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">云冈石窟</a>，17km / 30min</div></div>
+        <div class="row"><div class="t">09:00–12:30</div><div class="c"><b>云冈石窟 3.5h</b>（平地步道为主，可坐电瓶车省力，16:30 停止入园）<span class="need">需预约</span></div></div>
+        <div class="row"><div class="t">12:30–13:30</div><div class="c meal">午餐（景区简餐或回市区）</div></div>
+        <div class="row"><div class="t">13:30–14:00</div><div class="c">回大同古城</div></div>
+        <div class="row"><div class="t">14:00–15:00</div><div class="c"><a class="loc" href="https://api.map.baidu.com/marker?location=40.0899,113.2796&amp;title=华严寺&amp;content=华严寺&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">华严寺</a>（昨日已去则改<a class="loc" href="https://api.map.baidu.com/marker?location=40.0883,113.2860&amp;title=善化寺&amp;content=善化寺&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">善化寺</a>）</div></div>
+        <div class="row"><div class="t">15:15–16:15</div><div class="c"><a class="loc" href="https://api.map.baidu.com/marker?location=40.0883,113.2860&amp;title=善化寺&amp;content=善化寺&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">善化寺</a>（17:00 停止入园）</div></div>
+        <div class="row"><div class="t">16:20–17:00</div><div class="c"><a class="loc" href="https://api.map.baidu.com/marker?location=40.0900,113.2833&amp;title=大同九龙壁&amp;content=大同九龙壁&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">九龙壁</a> / 古城墙散步</div></div>
+        <div class="row"><div class="t">18:00–19:30</div><div class="c meal">晚餐</div></div>
+      </div>
+    </div>
+  </details>
+
+  <!-- 12/27 -->
+  <details class="day" style="--c:var(--d3)">
+    <summary><span class="dot"></span><span class="dtitle">12/27 周日 · 应县木塔 + 雁门关</span><span class="stay">住太原钟楼附近</span><span class="arrow">›</span></summary>
+    <div class="day-body">
+      <div class="daymap">
+        <svg viewBox="0 0 320 90" role="img" aria-label="12月27日路线：大同—应县木塔—雁门关—太原">
+          <path d="M24 52 L110 60 L188 40 L296 62" fill="none" stroke="var(--d3)" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+          <g font-size="11" fill="var(--ink)" font-family="Georgia,'Songti SC',serif">
+            <circle cx="24" cy="52" r="5" fill="var(--d3)"/><text x="4" y="78">大同</text>
+            <circle cx="110" cy="60" r="5" fill="var(--d3)"/><text x="84" y="80">应县木塔</text>
+            <circle cx="188" cy="40" r="5" fill="var(--d3)"/><text x="164" y="28">雁门关</text>
+            <circle cx="296" cy="62" r="5" fill="var(--d3)"/><text x="274" y="82">太原</text>
+          </g>
+        </svg>
+      </div>
+      <a class="navall" href="https://api.map.baidu.com/direction?origin=40.0899,113.2796&amp;destination=37.8680,112.5500&amp;mid=39.5597,113.1847|39.3936,112.8540&amp;mode=driving&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">一键打开全天多点导航</a>
+      <div class="tl">
+        <div class="row"><div class="t">07:30–08:00</div><div class="c meal">早餐、退房，行李放车上</div></div>
+        <div class="row"><div class="t">08:00–09:00</div><div class="c">大同古城 → <a class="loc" href="https://api.map.baidu.com/marker?location=39.5597,113.1847&amp;title=应县木塔&amp;content=应县木塔&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">应县木塔</a>，75km / 1h</div></div>
+        <div class="row"><div class="t">09:00–10:00</div><div class="c"><b>应县木塔 1h</b>（冬季 8:00–17:00，仅开放一层，平地）</div></div>
+        <div class="row"><div class="t">10:00–11:15</div><div class="c">应县 → <a class="loc" href="https://api.map.baidu.com/marker?location=39.3936,112.8540&amp;title=雁门关&amp;content=雁门关&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">雁门关</a>，70km / 1h15m</div></div>
+        <div class="row"><div class="t">11:15–11:30</div><div class="c">停车、摆渡车 10 元/人（自愿，北门进省力）</div></div>
+        <div class="row"><div class="t">11:30–13:30</div><div class="c"><b>雁门关 2h</b>（16:30 停止入园）<span class="need">需预约</span></div></div>
+        <div class="row"><div class="t">13:30–14:30</div><div class="c meal">午餐（代县或景区）</div></div>
+        <div class="row"><div class="t">14:30–17:00</div><div class="c">雁门关 → 太原，190km / 2.4h</div></div>
+        <div class="row"><div class="t">17:00–17:30</div><div class="c">入住<a class="loc" href="https://api.map.baidu.com/marker?location=37.8680,112.5500&amp;title=太原柳巷五洲假日酒店&amp;content=太原迎泽区水西门街6号&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">五洲假日酒店</a></div></div>
+        <div class="row"><div class="t">18:00–19:30</div><div class="c meal">晚餐、钟楼街夜景</div></div>
+      </div>
+    </div>
+  </details>
+
+  <!-- 12/28 -->
+  <details class="day" style="--c:var(--d4)">
+    <summary><span class="dot"></span><span class="dtitle">12/28 周一 · 晋祠 + 平遥古城</span><span class="stay">住平遥古城内</span><span class="arrow">›</span></summary>
+    <div class="day-body">
+      <div class="daymap">
+        <svg viewBox="0 0 320 90" role="img" aria-label="12月28日路线：太原—晋祠—平遥古城">
+          <path d="M290 48 L180 58 L48 64" fill="none" stroke="var(--d4)" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+          <g font-size="11" fill="var(--ink)" font-family="Georgia,'Songti SC',serif">
+            <circle cx="290" cy="48" r="5" fill="var(--d4)"/><text x="262" y="74">太原</text>
+            <circle cx="180" cy="58" r="5" fill="var(--d4)"/><text x="152" y="80">晋祠</text>
+            <circle cx="48" cy="64" r="5" fill="var(--d4)"/><text x="14" y="84">平遥古城</text>
+          </g>
+        </svg>
+      </div>
+      <a class="navall" href="https://api.map.baidu.com/direction?origin=37.8680,112.5500&amp;destination=37.1970,112.1860&amp;mid=37.7082,112.4257&amp;mode=driving&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">一键打开全天多点导航</a>
+      <div class="tl">
+        <div class="row"><div class="t">08:00–08:30</div><div class="c meal">早餐、退房</div></div>
+        <div class="row"><div class="t">08:30–09:00</div><div class="c">市区 → <a class="loc" href="https://api.map.baidu.com/marker?location=37.7082,112.4257&amp;title=晋祠博物馆&amp;content=晋祠博物馆&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">晋祠</a>，20km / 30min</div></div>
+        <div class="row"><div class="t">09:00–12:00</div><div class="c"><b>晋祠 3h</b>（9:00 开门，平缓好走）<span class="need">需预约</span></div></div>
+        <div class="row"><div class="t">12:00–13:00</div><div class="c meal">午餐（晋祠附近）</div></div>
+        <div class="row"><div class="t">13:00–14:30</div><div class="c">晋祠 → <a class="loc" href="https://api.map.baidu.com/marker?location=37.1970,112.1860&amp;title=平遥古城&amp;content=平遥古城&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">平遥</a>，100km / 1.5h</div></div>
+        <div class="row"><div class="t">14:30–17:30</div><div class="c"><b>平遥古城核心</b>：县衙、日昇昌、南大街；城墙要爬可跳过</div></div>
+        <div class="row"><div class="t">18:00–19:00</div><div class="c">入住古城内客栈（亚朵，接驳车接送行李）、休整</div></div>
+        <div class="row"><div class="t">19:00–20:30</div><div class="c meal">晚餐 + 古城夜景（南大街、市楼）</div></div>
+      </div>
+    </div>
+  </details>
+
+  <!-- 12/29 -->
+  <details class="day" style="--c:var(--d5)">
+    <summary><span class="dot"></span><span class="dtitle">12/29 周二 · 博物院 + 分拨返程</span><span class="stay">返程</span><span class="arrow">›</span></summary>
+    <div class="day-body">
+      <div class="daymap">
+        <svg viewBox="0 0 320 90" role="img" aria-label="12月29日路线：平遥—太原博物院—机场">
+          <path d="M40 60 L180 45 L280 62" fill="none" stroke="var(--d5)" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+          <g font-size="11" fill="var(--ink)" font-family="Georgia,'Songti SC',serif">
+            <circle cx="40" cy="60" r="5" fill="var(--d5)"/><text x="10" y="82">平遥</text>
+            <circle cx="180" cy="45" r="5" fill="var(--d5)"/><text x="146" y="32">山西博物院</text>
+            <circle cx="280" cy="62" r="5" fill="var(--d5)"/><text x="256" y="82">武宿机场</text>
+          </g>
+        </svg>
+      </div>
+      <a class="navall" href="https://api.map.baidu.com/direction?origin=37.1970,112.1860&amp;destination=37.7468,112.6324&amp;mid=37.8764,112.5339&amp;mode=driving&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">一键打开全天多点导航</a>
+
+      <div class="split">早飞的 1 位 · 自行前往机场</div>
+      <div class="tl">
+        <div class="row"><div class="t">07:30–08:00</div><div class="c meal">早餐、退房</div></div>
+        <div class="row"><div class="t">08:30 前</div><div class="c">平遥 → <a class="loc" href="https://api.map.baidu.com/marker?location=37.7468,112.6324&amp;title=太原武宿国际机场&amp;content=太原武宿国际机场&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">武宿机场</a>，100km / 1.5h（提前一天约车）</div></div>
+        <div class="row"><div class="t">10:30 前</div><div class="c">到机场值机</div></div>
+        <div class="row"><div class="t">12:55</div><div class="c"><b>太原 → 无锡</b></div></div>
+      </div>
+
+      <div class="split">其余 3 位 · 同车直达博物院</div>
+      <div class="tl">
+        <div class="row"><div class="t">07:30–08:00</div><div class="c meal">早餐、退房，行李放车上</div></div>
+        <div class="row"><div class="t">08:00–09:30</div><div class="c">平遥 → <a class="loc" href="https://api.map.baidu.com/marker?location=37.8764,112.5339&amp;title=山西博物院&amp;content=山西博物院&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">山西博物院</a>，100km / 1.5h，不绕机场</div></div>
+        <div class="row"><div class="t">09:30–12:30</div><div class="c"><b>山西博物院 3h</b>（免费需预约，行李放车上或存包处）<span class="need">需预约</span></div></div>
+        <div class="row"><div class="t">12:30–13:30</div><div class="c meal">午餐</div></div>
+        <div class="row"><div class="t">13:30–15:30</div><div class="c">附近转转：<a class="loc" href="https://api.map.baidu.com/marker?location=37.8790,112.5360&amp;title=山西青铜博物馆&amp;content=山西青铜博物馆&amp;output=html&amp;coord_type=gcj02&amp;src=travel-handbook" target="_blank" rel="noopener">山西青铜博物馆</a>（隔壁、免预约、凭身份证）或柳巷钟楼街</div></div>
+        <div class="row"><div class="t">傍晚</div><div class="c">按实际航班去机场，还车后返程</div></div>
+      </div>
+    </div>
+  </details>
+
+</section>
+
+<!-- 待办 -->
+<section class="card" id="todos">
+  <h2><span class="num">!</span>待办清单</h2>
+  <p class="sec-hint">按优先级排列，办完一项告诉我，我更新页面。</p>
+  <ul>
+    <li><b>山西博物院预约</b>（12/29 参观）：12/26 晚 20:00 公众号放票（提前 3 天，票源最全），3 人一个预约单，刷身份证原件；12/29 早 8:00 有当天票兜底。</li>
+    <li><b>云冈石窟预约</b>（12/26 参观）：最晚提前一天，小程序「云冈石窟文旅」。</li>
+    <li><b>雁门关预约</b>（12/27 参观）：最晚提前一天，公众号「雁门关景区」。</li>
+    <li><b>晋祠预约</b>（12/28 参观）：最晚提前一天，公众号「中国晋祠」。</li>
+    <li><b>返程航班</b>：3 位傍晚/晚班当天订（建议 18:00 后起飞）；早飞那位的航班号补给我。</li>
+    <li><b>提前一天约车</b>：送早飞那位从平遥去武宿机场，留足 1.5h 车程 + 2h 值机。</li>
+    <li><b>现场买即可</b>：悬空寺摆渡车 20 元/人、入园票 15 元；应县木塔约 50 元；平遥城内景点通票 125 元（3 天有效）。</li>
+  </ul>
+</section>
+
+<!-- 贴士 -->
+<section class="card" id="tips">
+  <h2><span class="num">i</span>实用贴士</h2>
+  <div class="tips">
+    <div class="tip" style="--c:var(--d1)"><b>悬空寺登临 · 恐高关不是体力关</b>全程 1–1.5h、最高约 58 米，不算爬山；但栈道窄陡、单行不能回头、栏杆偏低。有人恐高就只买 15 元入园票在广场等，不必陪着买登临票。</div>
+    <div class="tip" style="--c:var(--d3)"><b>雁门关 · 省力走法</b>关城台阶陡坡多，北门进 + 摆渡车 + 电瓶车能省掉大部分爬升，雁塔观景台可选不上。</div>
+    <div class="tip" style="--c:var(--d2)"><b>云冈 · 平地为主</b>步道平整，个别洞窟几级台阶、西部一段缓坡，可坐电瓶车，属中等步行，不是爬山。</div>
+    <div class="tip" style="--c:var(--d4)"><b>平遥 · 车进不了古城</b>包车停城门停车场，亚朵有接驳车接送行李；石板路，城内靠步行，可坐电瓶车代步，行李尽量精简。</div>
+    <div class="tip call" style="--c:var(--d5)"><b>出发前打电话确认开放</b>悬空寺冬季 8:30–16:30、摆渡车 8:00–16:00，临时闭园有过先例：<a class="tel" href="tel:03504785318">0350-4785318</a>。雁门关 208 国道结冰可能临时关闭：<a class="tel" href="tel:03506100519">0350-6100519</a>。</div>
+    <div class="tip" style="--c:var(--d1)"><b>冬季保暖</b>晋北比太原冷得多，洋葱式穿衣（速干内层 + 抓绒 + 防风外套），防滑鞋、保温杯必备；悬空寺栈道风口尤其冷。</div>
+    <div class="tip" style="--c:var(--d2)"><b>天黑早，卡住入园时间</b>多数景点 16:30–17:00 停止入园，别把景点压到下午太晚；云冈第 18 窟此前因渗水封闭，到场听景区安排。</div>
+    <div class="tip" style="--c:var(--d3)"><b>异地还车</b>大同取、太原还，订车时已含；还车前加满油、拍照留证。</div>
+  </div>
+</section>
+
+<footer>
+  所有时间均为北京时间（UTC+8），倒计时按绝对时间计算，跨时区打开不会算错。<br>
+  点蓝下划线地点名唤起百度地图，点电话直接拨号。
+</footer>
+
+</div>
+
+<script>
+// 访问口令：输对一次后本机记住，换设备要重新输
+(function(){
+  var CODE='shanxi1225';
+  var gate=document.getElementById('gate');
+  var input=document.getElementById('gateInput');
+  var btn=document.getElementById('gateBtn');
+  var err=document.getElementById('gateErr');
+  var KEY='sxtrip_ok';
+  function open(){gate.classList.add('hide');}
+  try{if(localStorage.getItem(KEY)===CODE){open();}}catch(e){}
+  function check(){
+    if(input.value.trim()===CODE){
+      try{localStorage.setItem(KEY,CODE);}catch(e){}
+      open();
+    }else{
+      err.textContent='口令不对，再试一次';
+      input.value='';
+      input.focus();
+    }
+  }
+  btn.addEventListener('click',check);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){check();}});
+})();
+(function(){
+  // 关键时间点：ISO 字符串带 +08:00，浏览器会按绝对时间解析，跨时区正确
+  var events=[
+    {t:'2026-12-25T06:20:00+08:00',n:'广州起飞 AQ1051',note:'广州 06:20 → 大同 09:35'},
+    {t:'2026-12-25T12:35:00+08:00',n:'悬空寺登临',note:'恒山游客中心 · 下午场登临票'},
+    {t:'2026-12-26T09:00:00+08:00',n:'云冈石窟',note:'平地步道 · 逛 3.5h'},
+    {t:'2026-12-26T20:00:00+08:00',n:'山西博物院放票',note:'提前 3 天那波 · 公众号 · 3 人一单'},
+    {t:'2026-12-27T09:00:00+08:00',n:'应县木塔',note:'仅开放一层 · 平地'},
+    {t:'2026-12-27T11:30:00+08:00',n:'雁门关',note:'北门进 + 摆渡车省力'},
+    {t:'2026-12-28T09:00:00+08:00',n:'晋祠',note:'9:00 开门 · 平缓好走'},
+    {t:'2026-12-28T14:30:00+08:00',n:'平遥古城',note:'县衙 · 日昇昌 · 南大街'},
+    {t:'2026-12-29T09:30:00+08:00',n:'山西博物院',note:'免费需预约 · 16:00 停止入馆'},
+    {t:'2026-12-29T12:55:00+08:00',n:'早飞航班起飞',note:'太原 → 无锡（1 位）'}
+  ];
+  var fmt=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false});
+  function pad(n){return String(n).padStart(2,'0')}
+  function tick(){
+    var now=Date.now(), idx=-1;
+    for(var i=0;i<events.length;i++){ if(Date.parse(events[i].t)>now){ idx=i; break; } }
+    var dEl=document.getElementById('cd'),hEl=document.getElementById('ch'),mEl=document.getElementById('cm'),sEl=document.getElementById('cs');
+    if(idx<0){
+      document.getElementById('evName').textContent='行程已结束';
+      document.getElementById('evNote').textContent='祝一路平安';
+      document.getElementById('evTime').textContent='';
+      dEl.textContent=hEl.textContent=mEl.textContent=sEl.textContent='00';
+      return;
+    }
+    var ev=events[idx], diff=Math.max(0,Date.parse(ev.t)-now);
+    var d=Math.floor(diff/86400000); diff-=d*86400000;
+    var h=Math.floor(diff/3600000); diff-=h*3600000;
+    var m=Math.floor(diff/60000); diff-=m*60000;
+    var s=Math.floor(diff/1000);
+    dEl.textContent=pad(d); hEl.textContent=pad(h); mEl.textContent=pad(m); sEl.textContent=pad(s);
+    document.getElementById('evName').textContent=ev.n;
+    document.getElementById('evNote').textContent=ev.note;
+    document.getElementById('evTime').textContent='北京时间 '+fmt.format(new Date(ev.t))+' · UTC+8';
+  }
+  tick(); setInterval(tick,1000);
+
+  var ul=document.getElementById('evList');
+  events.forEach(function(e){
+    var li=document.createElement('li');
+    li.innerHTML='<b>'+fmt.format(new Date(e.t))+'</b>　'+e.n+' <span style="color:var(--muted)">· '+e.note+'</span>';
+    ul.appendChild(li);
+  });
+
+  // 昼夜配色：跟随系统，按钮可手动覆盖并记住
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  var saved=null; try{saved=localStorage.getItem('sx-theme')}catch(e){}
+  if(saved) root.dataset.theme=saved;
+  btn.addEventListener('click',function(){
+    var cur=root.dataset.theme||(window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+    var next=cur==='dark'?'light':'dark';
+    root.dataset.theme=next;
+    try{localStorage.setItem('sx-theme',next)}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
